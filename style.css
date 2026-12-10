@@ -1,0 +1,158 @@
+/* ---------- Font ---------- */
+@font-face {
+  font-family: "FK Raster Grotesk";
+  src: url("fonts/FKRasterGroteskTrial-Sharp.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 64px 24px 120px;
+  background: #fff;
+  color: #000;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+h1,
+h2,
+.term,
+.divider {
+  font-family: "FK Raster Grotesk", Helvetica, Arial, sans-serif;
+  font-weight: normal;
+}
+
+/* ---------- Header ---------- */
+.page-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.term {
+  font-size: 40px;
+  margin: 0;
+}
+
+h1 {
+  font-size: 40px;
+  margin: 8px 0 0;
+  letter-spacing: 0.02em;
+}
+
+.divider {
+  text-align: center;
+  font-size: 28px;
+  letter-spacing: 0.05em;
+  margin: 16px 0 32px;
+}
+
+/* ---------- Grid ---------- */
+main {
+  max-width: 1060px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 100px;
+  row-gap: 48px;
+}
+
+/* ---------- Project card ---------- */
+.project h2 {
+  font-size: 30px;
+  margin: 0 0 16px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.project p {
+  margin: 0;
+}
+
+.overview {
+  margin-bottom: 20px !important;
+}
+
+.media {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  background: #d9d9d9;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bio {
+  margin-bottom: 10px !important;
+}
+
+.link {
+  display: block;
+  color: #000;
+  text-decoration: none;
+  margin-bottom: 10px;
+  width: fit-content;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Reveal on scroll (see script.js) ---------- */
+.project {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.project.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 720px) {
+  body {
+    padding-top: 40px;
+  }
+
+  .term,
+  h1 {
+    font-size: 30px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project h2 {
+    font-size: 24px;
+    white-space: normal;
+  }
+}
