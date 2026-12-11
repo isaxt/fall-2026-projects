@@ -106,10 +106,24 @@ main {
 
 .link {
   display: block;
-  color: #000;
+  color: #8900B7;
   text-decoration: none;
   margin-bottom: 10px;
   width: fit-content;
+}
+
+.papers-intro {
+  margin: 22px 0 12px !important;
+}
+
+.paper-note {
+  font-size: 13px;
+  color: #666;
+  margin: 0 0 2px !important;
+}
+
+.paper-note + .link {
+  margin-bottom: 14px;
 }
 
 .link:hover {
